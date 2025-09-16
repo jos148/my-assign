@@ -16,8 +16,13 @@ export function ImageCard() {
           <CardContent>
             <h2 className="text-2xl font-bold">Welcome</h2>
             <div className="flex">
-              <p className="mr-2">Explore the world of Minecraft with our curated content.</p>
-              <Button variant="outline" className="ml-auto text-black">
+              <p className="mr-2">
+                Explore the world of Minecraft with our curated content.
+              </p>
+              <Button
+                variant="outline"
+                className="ml-auto text-black dark:text-white dark:bg-black"
+              >
                 Get Started
               </Button>
             </div>
@@ -31,8 +36,11 @@ export function ImageCard() {
           <CardContent>
             <h2 className="text-2xl font-bold">Welcome</h2>
             <div className="flex">
-              <p className="mr-2">Dive into stunning 3D renders and animations created by our community.</p>
-              <Button variant="outline" className="ml-auto text-black">
+              <p className="mr-2">
+                Dive into stunning 3D renders and animations created by our
+                community.
+              </p>
+              <Button variant="outline" className="ml-auto text-black dark:text-white dark:bg-black">
                 Get Started
               </Button>
             </div>

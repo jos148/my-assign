@@ -3,7 +3,6 @@ import "./globals.css";
 import { AppNav } from '../components/app-nav';
 import { ThemeProvider } from "@/components/ui/theme-provider";
 import { Button } from "@/components/ui/button";
-//import { ErrorWrapper } from "./error-wrapper"
 
 export const metadata: Metadata = {
   title: {
