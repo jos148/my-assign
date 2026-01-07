@@ -23,7 +23,7 @@ export function AppNav() {
 
   return (
     <>
-      <nav className="sticky top-0 z-40 dark:bg-black dark:text-white bg-lily-white lg:block">
+      <nav className="sticky top-0 z-40 bg-lily-white lg:block">
         <div className="flex h-20 items-center gap-2 px-10">
           
           <Link href="/dashboard" className="mr-8 flex items-center space-x-2">
